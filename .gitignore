@@ -1,0 +1,16 @@
+# Dataset
+data/*.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# Mac
+.DS_Store
+
+# Streamlit cache
+.streamlit/
+
+# Virtual environment
+venv/
+.env
